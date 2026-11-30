@@ -2,12 +2,12 @@ import os
 import random
 import sys
 import time
-from arvore_binaria import ArvoreBinaria
 
 sys.setrecursionlimit(50000)
-
-# Ajuste de caminho para importar arvore_binaria.py da pasta pai
 sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), "..")))
+
+from arvore_binaria import ArvoreBinaria
+
 
 
 def executar_experimento():

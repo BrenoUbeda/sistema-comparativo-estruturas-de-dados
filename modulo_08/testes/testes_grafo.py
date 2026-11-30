@@ -2,9 +2,9 @@ import os
 import random
 import sys
 import time
-from grafo import GrafoLista, GrafoMatriz, resolver_labirinto
 
 sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), "..")))
+from grafo import GrafoLista, GrafoMatriz, resolver_labirinto
 
 
 def gerar_grafo(num_vertices, densidade=0.1):

@@ -3,7 +3,7 @@ import random
 import sys
 import time
 
-# Garante que o Python encontre o módulo max_heap.py mesmo se executado dentro da pasta 'testes'
+
 sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), "..")))
 from max_heap import Heap
 
@@ -23,7 +23,7 @@ def executar_experimento():
     print("=" * 80)
 
     # ---- INSERIR ----
-    print("\n>>> 1. EXPERIMENTO DE INSERÇÃO (Construção do Heap)")
+    print("\n1. EXPERIMENTO DE INSERÇÃO")
     print(
         f"{'N':<8} | {'Tempo Médio':<13} | {'Tempo Mín':<11} | {'Tempo Máx':<11} | {'Comparações':<13} | {'Trocas':<10}"
     )
@@ -65,7 +65,7 @@ def executar_experimento():
         )
 
     # 2. ---- REMOVER ----
-    print("\n>>> 2. EXPERIMENTO DE REMOÇÃO (Extração do Máximo até esvaziar)")
+    print("\n 2. EXPERIMENTO DE REMOÇÃO ")
     print(
         f"{'N':<8} | {'Tempo Médio':<13} | {'Tempo Mín':<11} | {'Tempo Máx':<11} | {'Comparações':<13} | {'Trocas':<10}"
     )
@@ -111,28 +111,20 @@ def executar_experimento():
             f"{n:<8} | {tempo_medio:>9.2f} ms | {tempo_min:>7.2f} ms | {tempo_max:>7.2f} ms | {comp_media:>13.0f} | {troca_media:>10.0f}"
         )
 
-    # 3. EXPORTAÇÃO OPCIONAL PARA CSV (Para facilitar gráficos/relatório)
-    caminho_csv = os.path.join(os.path.dirname(__file__), "resultados_modulo_05.csv")
-    try:
-        with open(caminho_csv, "w", encoding="utf-8") as f:
+    
+    with open( "w", encoding="utf-8") as f:
+        f.write(
+            "Operacao;N;Tempo_Medio_ms;Tempo_Min_ms;Tempo_Max_ms;Comparacoes_Medias;Trocas_Medias\n"
+        )
+        for r in resultados_insercao:
             f.write(
-                "Operacao;N;Tempo_Medio_ms;Tempo_Min_ms;Tempo_Max_ms;Comparacoes_Medias;Trocas_Medias\n"
+                f"Insercao;{r[0]};{r[1]:.4f};{r[2]:.4f};{r[3]:.4f};{r[4]:.0f};{r[5]:.0f}\n"
             )
-            for r in resultados_insercao:
-                f.write(
-                    f"Insercao;{r[0]};{r[1]:.4f};{r[2]:.4f};{r[3]:.4f};{r[4]:.0f};{r[5]:.0f}\n"
-                )
-            for r in resultados_remocao:
-                f.write(
-                    f"Remocao;{r[0]};{r[1]:.4f};{r[2]:.4f};{r[3]:.4f};{r[4]:.0f};{r[5]:.0f}\n"
-                )
-        print(f"\n[SUCESSO] Planilha de métricas salva em: {caminho_csv}")
-    except Exception as e:
-        print(f"\nAviso: não foi possível salvar o CSV: {e}")
+        for r in resultados_remocao:
+            f.write(
+                f"Remocao;{r[0]};{r[1]:.4f};{r[2]:.4f};{r[3]:.4f};{r[4]:.0f};{r[5]:.0f}\n"
+            )
 
-    print("\n" + "=" * 80)
-    print("Experimento concluído com sucesso!")
-    print("=" * 80)
 
 
 if __name__ == "__main__":

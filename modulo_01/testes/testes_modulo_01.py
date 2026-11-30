@@ -18,27 +18,27 @@ def executar_experimento():
     tempos_seq_rem, tempos_enc_rem = [], []
 
     for n in tamanhos:
-        # Lista Sequencial (Inserção no início - pior caso O(N))
+        
         l_seq = ListaSequencial(n)
         t0 = time.perf_counter()
         for i in range(n):
             l_seq.inserir(0, i)
         tempos_seq_ins.append(time.perf_counter() - t0)
 
-        # Lista Encadeada (Inserção no início - O(1))
+        
         l_enc = ListaEncadeada()
         t0 = time.perf_counter()
         for i in range(n):
             l_enc.inserir_inicio(i)
         tempos_enc_ins.append(time.perf_counter() - t0)
 
-        # Lista Sequencial (Remoção no início - pior caso O(N))
+        
         t0 = time.perf_counter()
         for _ in range(n):
             l_seq.remover(0)
         tempos_seq_rem.append(time.perf_counter() - t0)
 
-        # Lista Encadeada (Remoção no início - O(1))
+        
         t0 = time.perf_counter()
         for _ in range(n):
             l_enc.remover_inicio()

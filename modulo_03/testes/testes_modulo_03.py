@@ -19,7 +19,7 @@ def executar_experimento():
         ("Pior Caso", -1),
     ]
 
-    print("\n=== EXPERIMENTO MÓDULO 3: BUSCA (N = 10.000) ===")
+    print("\n===  BUSCA (N = 10.000) ===")
     print(
         f"{'Algoritmo':<22} | {'Cenário':<12} | {'Comparações':<12} | {'Tempo (µs)':<12}"
     )

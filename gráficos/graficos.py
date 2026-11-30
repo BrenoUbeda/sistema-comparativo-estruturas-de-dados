@@ -2,7 +2,7 @@ import matplotlib.pyplot as plt
 import pandas as pd
 
 # ---------------------------------------------------------
-# Gráfico 1: Algoritmos de Ordenação (Tempo Médio vs N)
+# Gráfico 1: Algoritmos de Ordenação
 # ---------------------------------------------------------
 tamanhos_ord = ["1.000", "5.000", "10.000"]
 
@@ -24,7 +24,7 @@ plt.savefig("grafico1_ordenacao.png", dpi=150)
 plt.close()
 
 # ---------------------------------------------------------
-# Gráfico 2: Algoritmos de Busca (Comparações no Pior Caso)
+# Gráfico 2: Algoritmos de Busca 
 # ---------------------------------------------------------
 algoritmos_busca = ["Busca Sequencial", "Busca Indexada", "Busca Binária"]
 comparacoes_pior = [10000, 101, 14]
@@ -41,7 +41,7 @@ plt.savefig("grafico2_busca.png", dpi=150)
 plt.close()
 
 # ---------------------------------------------------------
-# Gráfico 3: Árvore Binária de Busca (Balanceada vs Degenerada)
+# Gráfico 3: Árvore Binária de Busca 
 # ---------------------------------------------------------
 tamanhos_abb = ["1.000", "2.500", "5.000"]
 abb_balanceada = [0.13, 0.15, 0.17]
@@ -61,7 +61,7 @@ plt.savefig("grafico3_abb.png", dpi=150)
 plt.close()
 
 # ---------------------------------------------------------
-# Gráfico 4: Grafos (Consumo de Memória Matriz vs Lista)
+# Gráfico 4: Grafos 
 # ---------------------------------------------------------
 dados_grafos = pd.DataFrame(
     {

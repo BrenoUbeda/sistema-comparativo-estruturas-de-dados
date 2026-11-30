@@ -14,7 +14,7 @@ from modulo_04 import (
 def executar_experimento():
     print("\n=== EXPERIMENTO MÓDULO 4: RECURSÃO VS ITERAÇÃO ===")
 
-    # Teste 1: Fibonacci (N = 30)
+    #  Fibonacci (N = 30)
     n_fib = 30
     contador_fib = [0]
 
@@ -30,7 +30,7 @@ def executar_experimento():
     print(f" - Iterativo: {t_it:.4f} ms | Chamadas: 0")
     print(f" - Recursivo: {t_rec:.4f} ms | Chamadas: {contador_fib[0]}")
 
-    # Teste 2: Busca Binária (N = 100.000)
+    # Busca Binária (N = 100.000)
     dados = list(range(100000))
     chave = 99999
     contador_busca = [0]

@@ -26,7 +26,7 @@ def executar_experimento():
         ("Heap Sort", heap_sort),
     ]
 
-    print("\n=== EXPERIMENTO MÓDULO 2: ORDENAÇÃO (CASO MÉDIO - ALEATÓRIO) ===")
+    print("\n=== ORDENAÇÃO (CASO MÉDIO) ===")
     print(
         f"{'Algoritmo':<15} | {'N':<7} | {'Tempo (s)':<10} | {'Comparações':<12} | {'Trocas':<12}"
     )
